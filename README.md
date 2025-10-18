@@ -12,7 +12,7 @@
 
 
 
-<em>我们提出的两阶段框架总览：(1) 基于ISTTM的语义编码; (2) 基于原型检索的结构引导可视化。</em>
+<em>Overview of our proposed two-stage framework: (1) semantic encoding based on ISTTM; (2) structure-guided visualization based on prototype retrieval.</em>
 </div>
 
 Core Features
